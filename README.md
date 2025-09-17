@@ -1,8 +1,7 @@
 # Hola, soy Sofi
 
 Soy desarrolladora y me gusta crear apps y juegos. Trabajo principalmente con **Flutter**, **Firebase**, **Unity** y **Python**.  
-
-##⚡Proyectos destacados
+## ⚡Proyectos destacados
 - App de ventas en Flutter conectada a Firebase  
 - Juego en Unity con dinámicas de recolección y escenas  
 - Reconocimiento de gestos con Python y OpenCV  
